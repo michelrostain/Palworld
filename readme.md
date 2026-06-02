@@ -25,6 +25,11 @@ Palworld_Data-Tower BOSS attribute comparison :
 Transposer les lignes en colonnes.   
 
 2. **Création de la base de données et des tables**   
+Pour la création des tables, utilisation d'un outil permettant de générer les commandes MySql (pour les fichiers avec beaucoup de colonnes).    
+Pour la vérification des données avant l'import, création d'un fichier texte grace à un code python, qui permet de voir tous les types de données qui sont disponibles dans le fichiers et comment elles sont organisées.     
+En début de fichier, lors de la lecture Pandas du CSV, il y a la mention :     
+encoding = utf8-sig. Cette mention permet de supprimer l'information du type d'encodage utilisé. Celle ci est automatiquement rajoutée dans Excel, donc les fichoier CSV peuvent être porteur de cette mention qui peut faire planetr l'import de données.
+
 
 
 

@@ -1,0 +1,103 @@
+==================================================
+FICHIER : data/Palworld_Data-hide_pallu_attributes.csv
+Dimensions : 177 lignes x 71 colonnes
+==================================================
+
+>>> 1. VALEURS MANQUANTES
+OverrideNameTextID             17
+NamePrefixID                   17
+OverridePartnerSkillTextID     17
+ZukanIndexSuffix              177
+Element 2                     146
+AISightResponse               177
+Passive skill 1               160
+Passive skill 2               173
+Passive skill 3               177
+Passive skill 4               177
+
+>>> 2. COHERENCE DES TYPES
+  OK  | Chinese name (str) -> 143 valeurs uniques
+  OK  | code name (str) -> 177 valeurs uniques
+  OK  | OverrideNameTextID (str) -> 159 valeurs uniques
+  OK  | NamePrefixID (str) -> 159 valeurs uniques
+  OK  | OverridePartnerSkillTextID (str) -> 159 valeurs uniques
+  ??? | IsPal (bool) -> valeurs : [ True]
+  OK  | Tribe (str) -> 154 valeurs uniques
+  OK  | BPClass (str) -> 174 valeurs uniques
+  OK  | Pictorial ID (int64)
+  OK  | ZukanIndexSuffix (float64)
+  OK  | Size (str) -> 4 valeurs uniques
+  OK  | rarity (int64)
+  OK  | Element 1 (str) -> 9 valeurs uniques
+  OK  | Element 2 (str) -> 8 valeurs uniques
+  OK  | GenusCategory (str) -> 7 valeurs uniques
+  ??? | Organization (str) -> valeurs : <StringArray>
+['EPalOrganizationType::None']
+Length: 1, dtype: str
+  ??? | weapon (str) -> valeurs : <StringArray>
+['EPalWeaponType::None']
+Length: 1, dtype: str
+  ??? | WeaponEquip (bool) -> valeurs : [False]
+  OK  | HP (int64)
+  OK  | melee attack (int64)
+  OK  | Remote attack (int64)
+  OK  | defense (int64)
+  OK  | support (int64)
+  OK  | CraftSpeed (int64)
+  OK  | (being) damage multiplier (str) -> 4 valeurs uniques
+  OK  | Capture probability (str) -> 7 valeurs uniques
+  OK  | Experience multiplier (int64)
+  OK  | price (int64)
+  OK  | AIRResponse (str) -> 5 valeurs uniques
+  OK  | AISightResponse (float64)
+  OK  | slow walking speed (int64)
+  OK  | walking speed (int64)
+  OK  | running speed (int64)
+  OK  | Riding sprint speed (int64)
+  OK  | Handling speed (int64)
+  ??? | IsBoss (bool) -> valeurs : [ True False]
+  ??? | IsTowerBoss (bool) -> valeurs : [ True False]
+  OK  | BattleBGM (str) -> 6 valeurs uniques
+  ??? | IgnoreLeanBack (bool) -> valeurs : [ True False]
+  ??? | IgnoreBlowAway (bool) -> valeurs : [ True False]
+  OK  | MaxFullStomach (int64)
+  OK  | FullStomachDecreaseRate (int64)
+  OK  | FoodAmount (int64)
+  OK  | ViewingDistance (int64)
+  OK  | ViewingAngle (int64)
+  OK  | HearingRate (int64)
+  ??? | NooseTrap (bool) -> valeurs : [False]
+  ??? | Nocturnal (bool) -> valeurs : [ True False]
+  OK  | BiologicalGrade (int64)
+  ??? | Predator (bool) -> valeurs : [False  True]
+  ??? | Edible (bool) -> valeurs : [ True]
+  OK  | endurance (int64)
+  OK  | Male probability (int64)
+  OK  | fecundity (int64)
+  OK  | Breathing fire (int64)
+  OK  | watering (int64)
+  OK  | planting (int64)
+  OK  | generate electricity (int64)
+  OK  | manual (int64)
+  OK  | collection (int64)
+  OK  | logging (int64)
+  OK  | Mining (int64)
+  OK  | OilExtraction (not shown in game) (int64)
+  OK  | pharmaceutical (int64)
+  OK  | cool down (int64)
+  OK  | carry (int64)
+  OK  | pasture (int64)
+  OK  | Passive skill 1 (str) -> 11 valeurs uniques
+  OK  | Passive skill 2 (str) -> 4 valeurs uniques
+  OK  | Passive skill 3 (float64)
+  OK  | Passive skill 4 (float64)
+
+>>> 3. CARACTERES SPECIAUX
+Aucun caractère spécial problématique détecté.
+
+>>> 4. DOUBLONS
+Aucun doublon détecté.
+
+==================================================
+Validation terminée.
+==================================================
