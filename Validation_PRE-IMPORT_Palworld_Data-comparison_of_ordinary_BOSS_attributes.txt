@@ -1,0 +1,27 @@
+==================================================
+FICHIER : data/PRE-IMPORT_Palworld_Data-comparison_of_ordinary_BOSS_attributes.csv
+Dimensions : 130 lignes x 4 colonnes
+==================================================
+
+>>> 1. VALEURS MANQUANTES
+Aucune valeur manquante.
+
+>>> 2. COHERENCE DES TYPES
+  OK  | name (str) -> 91 valeurs uniques
+  OK  | value (float64)
+  ??? | attribute (str) -> valeurs : <StringArray>
+['hp', 'remote_attack', 'riding_speed']
+Length: 3, dtype: str
+  ??? | is_boss (bool) -> valeurs : [ True False]
+
+>>> 3. CARACTERES SPECIAUX
+Aucun caractère spécial problématique détecté.
+
+>>> 4. DOUBLONS
+Aucun doublon détecté.
+
+>>> 5. NOMS DE COLONNES INVALIDES
+
+==================================================
+Validation terminée.
+==================================================

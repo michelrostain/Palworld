@@ -17,7 +17,13 @@ def clean_column_names(df):
         col_clean = col_clean.replace(" ", "_")
         col_clean = re.sub(r'_+', '_', col_clean)      # fusionne les underscores multiples
         col_clean = col_clean.strip("_")               # supprime les underscores en début/fin
+
+        # Si le nom commence par un chiffre, on le déplace à la fin
+        if col_clean[0].isdigit():
+            # Sépare le chiffre du reste et inverse l'ordre
+            col_clean = re.sub(r'^(\d+)(.*)', r'\2_\1', col_clean)
         new_columns.append(col_clean)
+
     df.columns = new_columns
     return df
 

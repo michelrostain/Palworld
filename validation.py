@@ -59,6 +59,13 @@ def pre_import_validation(filepath):
         else:
             f.write(f"  /!\\ | {nb_doublons} ligne(s) dupliquée(s) détectée(s)\n")
 
+        # Vérifie si des noms de colonnes commencent par un chiffre
+        f.write("\n>>> 5. NOMS DE COLONNES INVALIDES\n")
+        for col in df.columns:
+            if col[0].isdigit():
+                f.write(f"  /!\\ | '{col}' commence par un chiffre — possible décalage de données\n")
+
+
         f.write(f"\n{'='*50}\n")
         f.write("Validation terminée.\n")
         f.write(f"{'='*50}\n")

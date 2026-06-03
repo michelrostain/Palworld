@@ -1,0 +1,95 @@
+==================================================
+FICHIER : data/Palworld_Data--Palu_combat_attribute_table.csv
+Dimensions : 138 lignes x 50 colonnes
+==================================================
+
+>>> 1. VALEURS MANQUANTES
+OverrideNameTextID            137
+NamePrefixID                  138
+OverridePartnerSkillTextID    137
+variant                       105
+Element 2                     112
+nocturnal                     113
+AISightResponse               138
+Riding sprint speed            77
+Must bring entry 1            121
+Must bring entry 2            134
+
+>>> 2. COHERENCE DES TYPES
+  OK  | ID (int64)
+  OK  | Chinese name (str) -> 137 valeurs uniques
+  OK  | Name (str) -> 138 valeurs uniques
+  OK  | CodeName (str) -> 138 valeurs uniques
+  ??? | OverrideNameTextID (str) -> valeurs : <StringArray>
+[nan, 'PAL_NAME_PlantSlime']
+Length: 2, dtype: str
+  OK  | NamePrefixID (float64)
+  ??? | OverridePartnerSkillTextID (str) -> valeurs : <StringArray>
+[nan, 'PARTNERSKILL_PlantSlime']
+Length: 2, dtype: str
+  ??? | IsPal (bool) -> valeurs : [ True]
+  OK  | Tribe (str) -> 137 valeurs uniques
+  OK  | BPClass (str) -> 138 valeurs uniques
+  ??? | variant (str) -> valeurs : <StringArray>
+[nan, 'yes']
+Length: 2, dtype: str
+  OK  | Volume size (str) -> 5 valeurs uniques
+  OK  | rarity (int64)
+  OK  | Element 1 (str) -> 9 valeurs uniques
+  OK  | Element 2 (str) -> 8 valeurs uniques
+  OK  | GenusCategory (str) -> 7 valeurs uniques
+  ??? | Organization (str) -> valeurs : <StringArray>
+['EPalOrganizationType::None']
+Length: 1, dtype: str
+  ??? | weapon (str) -> valeurs : <StringArray>
+['EPalWeaponType::None']
+Length: 1, dtype: str
+  ??? | WeaponEquip (bool) -> valeurs : [False]
+  ??? | nocturnal (str) -> valeurs : <StringArray>
+[nan, 'yes']
+Length: 2, dtype: str
+  OK  | 4D total (int64)
+  OK  | HP (int64)
+  OK  | melee attack (int64)
+  OK  | Remote attack (int64)
+  OK  | defense (int64)
+  OK  | support (int64)
+  OK  | Speed of work (int64)
+  OK  | Level 1 (str) -> 15 valeurs uniques
+  OK  | Level 20 (str) -> 18 valeurs uniques
+  OK  | Level 50 (str) -> 18 valeurs uniques
+  OK  | AIRResponse (str) -> 5 valeurs uniques
+  OK  | AISightResponse (float64)
+  OK  | endurance (int64)
+  OK  | slow walking speed (int64)
+  OK  | walking speed (int64)
+  OK  | running speed (int64)
+  OK  | Riding sprint speed (float64)
+  OK  | (being) damage multiplier (str) -> 8 valeurs uniques
+  OK  | catch rate (str) -> 6 valeurs uniques
+  ??? | Experience multiplier (str) -> valeurs : <StringArray>
+['100%']
+Length: 1, dtype: str
+  OK  | price (int64)
+  OK  | Must bring entry 1 (str) -> 11 valeurs uniques
+  OK  | Must bring entry 2 (str) -> 4 valeurs uniques
+  OK  | Numerical description (str) -> 36 valeurs uniques
+  OK  | lv1 (str) -> 28 valeurs uniques
+  OK  | lv2 (str) -> 32 valeurs uniques
+  OK  | lv3 (str) -> 34 valeurs uniques
+  OK  | lv4 (str) -> 31 valeurs uniques
+  OK  | lv5 (str) -> 29 valeurs uniques
+  OK  | Skill description (str) -> 120 valeurs uniques
+
+>>> 3. CARACTERES SPECIAUX
+  /!\ | Skill description -> 93 cellule(s) avec virgule/guillemet/saut de ligne
+
+>>> 4. DOUBLONS
+Aucun doublon détecté.
+
+>>> 5. NOMS DE COLONNES INVALIDES
+  /!\ | '4D total' commence par un chiffre — possible décalage de données
+
+==================================================
+Validation terminée.
+==================================================

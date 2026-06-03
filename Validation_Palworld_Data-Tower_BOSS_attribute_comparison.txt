@@ -1,0 +1,38 @@
+==================================================
+FICHIER : data/Palworld_Data-Tower_BOSS_attribute_comparison.csv
+Dimensions : 10 lignes x 17 colonnes
+==================================================
+
+>>> 1. VALEURS MANQUANTES
+Aucune valeur manquante.
+
+>>> 2. COHERENCE DES TYPES
+  OK  | name (str) -> 10 valeurs uniques
+  OK  | HP (int64)
+  OK  | melee attack (int64)
+  OK  | Remote attack (int64)
+  OK  | defense (int64)
+  OK  | Support (int64)
+  OK  | experience ratio (int64)
+  OK  | slow walking speed (int64)
+  OK  | walking speed (int64)
+  OK  | running speed (int64)
+  OK  | riding speed (int64)
+  OK  | Handling speed (int64)
+  ??? | Ignore the bluntness (bool) -> valeurs : [ True False]
+  ??? | Ignore displacement (bool) -> valeurs : [ True False]
+  OK  | BiologicalGrade (int64)
+  OK  | endurance (int64)
+  OK  | fecundity (int64)
+
+>>> 3. CARACTERES SPECIAUX
+Aucun caractère spécial problématique détecté.
+
+>>> 4. DOUBLONS
+Aucun doublon détecté.
+
+>>> 5. NOMS DE COLONNES INVALIDES
+
+==================================================
+Validation terminée.
+==================================================

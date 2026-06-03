@@ -31,6 +31,23 @@ En début de fichier, lors de la lecture Pandas du CSV, il y a la mention :
 encoding = utf8-sig. Cette mention permet de supprimer l'information du type d'encodage utilisé. Celle ci est automatiquement rajoutée dans Excel, donc les fichoier CSV peuvent être porteur de cette mention qui peut faire planetr l'import de données.
 
 
+Après la création des tables, l'arborescence à faire  : 
+
+pals-analysis/
+├── data/
+│   ├── raw/          # CSV sources originaux
+│   └── import/       # CSV préparés pour l'import (préfixe IMPORT_)
+├── sql/              # fichiers .sql générés
+├── reports/          # rapports de validation .txt
+├── utils/            # fichiers .py utilitaires
+│   ├── CSV_clean.py
+│   ├── CSV_clean_nan.py
+│   ├── validation.py
+│   └── mysql_import.py
+├── notebook.ipynb
+├── app.py
+└── README.md
+
 
 
 

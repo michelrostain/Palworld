@@ -1,0 +1,25 @@
+==================================================
+FICHIER : data/PRE-IMPORT_refresh_level.csv
+Dimensions : 136 lignes x 4 colonnes
+==================================================
+
+>>> 1. VALEURS MANQUANTES
+Aucune valeur manquante.
+
+>>> 2. COHERENCE DES TYPES
+  OK  | id (float64)
+  OK  | name (str) -> 135 valeurs uniques
+  OK  | min_level (float64)
+  OK  | max_level (float64)
+
+>>> 3. CARACTERES SPECIAUX
+Aucun caractère spécial problématique détecté.
+
+>>> 4. DOUBLONS
+Aucun doublon détecté.
+
+>>> 5. NOMS DE COLONNES INVALIDES
+
+==================================================
+Validation terminée.
+==================================================

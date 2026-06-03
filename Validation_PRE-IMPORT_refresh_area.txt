@@ -1,0 +1,34 @@
+==================================================
+FICHIER : data/PRE-IMPORT_refresh_area.csv
+Dimensions : 284 lignes x 8 colonnes
+==================================================
+
+>>> 1. VALEURS MANQUANTES
+min_level     139
+fecundity     139
+night_only    261
+max_level     145
+
+>>> 2. COHERENCE DES TYPES
+  OK  | id (float64)
+  OK  | name (str) -> 135 valeurs uniques
+  OK  | min_level (float64)
+  OK  | fecundity (float64)
+  OK  | refresh_type (str) -> 5 valeurs uniques
+  ??? | night_only (str) -> valeurs : <StringArray>
+[nan, 'yes']
+Length: 2, dtype: str
+  OK  | refresh_area (str) -> 10 valeurs uniques
+  OK  | max_level (float64)
+
+>>> 3. CARACTERES SPECIAUX
+Aucun caractère spécial problématique détecté.
+
+>>> 4. DOUBLONS
+Aucun doublon détecté.
+
+>>> 5. NOMS DE COLONNES INVALIDES
+
+==================================================
+Validation terminée.
+==================================================

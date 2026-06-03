@@ -1,0 +1,51 @@
+==================================================
+FICHIER : data/Palworld_Data-Palu_Job_Skills_Table.csv
+Dimensions : 138 lignes x 23 colonnes
+==================================================
+
+>>> 1. VALEURS MANQUANTES
+night shift                                       113
+Handling speed                                     82
+ranch items                                       125
+pasture minimum output                            125
+The largest ranch (Rank = partner skill level)    125
+
+>>> 2. COHERENCE DES TYPES
+  OK  | ID (int64)
+  OK  | English name (str) -> 138 valeurs uniques
+  OK  | Chinese name (str) -> 137 valeurs uniques
+  OK  | Volume size (str) -> 5 valeurs uniques
+  OK  | Food intake (int64)
+  ??? | night shift (str) -> valeurs : <StringArray>
+[nan, 'yes']
+Length: 2, dtype: str
+  OK  | Total skills (int64)
+  OK  | Make a fire (int64)
+  OK  | watering (int64)
+  OK  | planting (int64)
+  OK  | generate electricity (int64)
+  OK  | manual (int64)
+  OK  | collection (int64)
+  OK  | logging (int64)
+  OK  | Mining (int64)
+  OK  | pharmaceutical (int64)
+  OK  | cool down (int64)
+  OK  | pasture (int64)
+  OK  | carry (int64)
+  OK  | Handling speed (float64)
+  OK  | ranch items (str) -> 10 valeurs uniques
+  OK  | pasture minimum output (str) -> 4 valeurs uniques
+  OK  | The largest ranch (Rank = partner skill level) (str) -> 4 valeurs uniques
+
+>>> 3. CARACTERES SPECIAUX
+  /!\ | pasture minimum output -> 1 cellule(s) avec virgule/guillemet/saut de ligne
+  /!\ | The largest ranch (Rank = partner skill level) -> 1 cellule(s) avec virgule/guillemet/saut de ligne
+
+>>> 4. DOUBLONS
+Aucun doublon détecté.
+
+>>> 5. NOMS DE COLONNES INVALIDES
+
+==================================================
+Validation terminée.
+==================================================

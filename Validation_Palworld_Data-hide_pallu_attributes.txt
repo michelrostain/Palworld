@@ -98,6 +98,8 @@ Aucun caractère spécial problématique détecté.
 >>> 4. DOUBLONS
 Aucun doublon détecté.
 
+>>> 5. NOMS DE COLONNES INVALIDES
+
 ==================================================
 Validation terminée.
 ==================================================
