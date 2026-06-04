@@ -6,7 +6,7 @@ def pre_import_validation(filepath):
     df = pd.read_csv(filepath, encoding="utf-8-sig")
     nom_fichier = filepath.split("/")[-1].replace(".csv", "")
 
-    with open(f"Validation_{nom_fichier}.txt", "w", encoding="utf-8") as f:
+    with open(f"rapports/Validation_{nom_fichier}.txt", "w", encoding="utf-8") as f:
 
         f.write(f"{'='*50}\n")
         f.write(f"FICHIER : {filepath}\n")
