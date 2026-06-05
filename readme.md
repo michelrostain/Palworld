@@ -48,7 +48,33 @@ pals-analysis/
 ├── app.py
 └── README.md
 
+### Nettoyage de la base de données SQL   
+
+1) Table combat_attribute     
+
+Le rapport de validation me dit que le document possède 138 lignes et 50 colonnes.
+Pour les valeurs manquantes : 
+
+* Les colonnes avec 138 valeurs manquantes peuvent être supprimées : NamePrefixID, AISightResponse.
+* Les colonnes avec 137 valeurs manquantes doivent être considérées : est ce que cette valeur unique dans une ligne a un réel impact sur le pal concerné ? : OverrideNameTextID, OverridePartnerSkillTextID, 
+* Les colonnes avec peu de valeurs  : Must bring entry 1 : 121 valeurs manquantes et  Must bring entry 2 : 134. On dirait des colonnées destinées à un futur ajout (comme des notres) avec le mot "must" ?
+* Nocturnal : la colonne variant peux  avoir les cellules vides remplacées par "no" au lien de NaN
+* Riding sprint speed : est ce qu'on peut remplacer les cellules vides par la valeur des cellules de la colonne running_speed ?
+* Element2 : les cases vides peuvent rester vides ou  être remplacées par None (ou NaN)
+* Variant : la colonne variant peux  avoir les cellules vides remplacées par "no" au lien de NaN
+
+Cohérence des types :
+
+* Les colonnes possédant une seule valeur unique dans toutes les cellules seront supprimées : IsPal, organization, weapon, weaponequip, speed of work, experience_multiplier
+* Reformater la colonne Tribe pour supprimer "EPalTribeID::" de toutes les cellules (c'est dans 100% des cellules)
+* Reformater la colonne genuscategorie pour supprimer "EPalGenusCategoryType::" de toutes les cellules (c'est dans 100% des cellules)
+
+TOutes les autres tablkes sont nettoyées.   
 
 
+### Les jointures   
 
+combat_attribute : ID, chinese_name, name    
+hidden_attribute : code_name (avec GYM et BOSS extrait dans une autre colonne)
+job_skills : ID, english_name, chinese_name
 
