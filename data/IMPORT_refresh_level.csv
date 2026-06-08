@@ -1,0 +1,137 @@
+id,name,min_level,max_level
+1.0,Mian Youyou,1.0,14.0
+2.0,Naughty cat,1.0,13.0
+3.0,Pipi Chicken,1.0,13.0
+4.0,green leaf rat,2.0,13.0
+5.0,tinder fox,2.0,18.0
+6.0,surf duck,2.0,13.0
+7.0,Volt Meow,3.0,17.0
+8.0,Neolepithecus,2.0,13.0
+9.0,Fire Deer,2.0,13.0
+10.0,Keimaru,2.0,45.0
+11.0,King Keimaru,15.0,22.0
+12.0,electric rat,3.0,13.0
+12.0,ice agouti,10.0,10.0
+13.0,Ye Ni Ni (Special),2.0,14.0
+13.0,Ye NiNi,2.0,14.0
+14.0,Tamamo fox,3.0,13.0
+15.0,Tikar,3.0,14.0
+16.0,pot elephant,1.0,13.0
+17.0,Look at the devil,3.0,14.0
+18.0,Miruffy,2.0,14.0
+19.0,sleep demon,3.0,15.0
+20.0,sage pig,2.0,13.0
+21.0,Lunati,3.0,19.0
+22.0,Escape Rat,5.0,40.0
+23.0,squid,5.0,13.0
+24.0,ice cream,30.0,45.0
+24.0,Meowster,5.0,15.0
+25.0,Rumiel,2.0,13.0
+26.0,hunting wolves,4.0,15.0
+27.0,Fried egg bird,11.0,40.0
+28.0,Bona Rabbit,10.0,29.0
+29.0,Boba Cow,10.0,19.0
+30.0,Thorn Fairy,16.0,29.0
+31.0,Sharkboy,20.0,29.0
+31.0,red shark,25.0,38.0
+32.0,Hanging spirit,14.0,40.0
+32.0,Icebound Spirit,33.0,35.0
+33.0,Ye Panda,25.0,29.0
+33.0,Lei Panda,31.0,37.0
+34.0,Marshmallow,14.0,19.0
+35.0,bush sheep,6.0,41.0
+36.0,Melupa,5.0,17.0
+37.0,Only a deer,18.0,22.0
+37.0,Zixia Deer,6.0,13.0
+38.0,Swift Falcon,9.0,40.0
+39.0,Ji Xiaotu,2.0,19.0
+40.0,Dark Demon Sheep,40.0,45.0
+40.0,Balrog Sheep,29.0,38.0
+41.0,Huan Yue Butterfly,18.0,29.0
+42.0,Blazing Ox,9.0,39.0
+43.0,Pa Pa Pa Catfish,14.0,38.0
+44.0,Black Crow Hermit,12.0,40.0
+45.0,Hot-blooded lizard,15.0,38.0
+45.0,punk lizard,29.0,40.0
+46.0,Moonscythe Demon,12.0,29.0
+47.0,Tianqinniao,9.0,29.0
+48.0,Feather Archer,21.0,29.0
+48.0,mountain shooter,30.0,40.0
+49.0,Iron Fist Ape,18.0,29.0
+50.0,knight bee,20.0,25.0
+51.0,queen bee,28.0,31.0
+52.0,Laughing Nightmare Cat,17.0,29.0
+53.0,Mao duster,7.0,27.0
+54.0,Dad Mao,11.0,32.0
+55.0,Whirling Weasel,11.0,45.0
+56.0,thunder wildebeest,7.0,31.0
+57.0,blowing snow fox,28.0,32.0
+58.0,fire unicorn,29.0,38.0
+58.0,evil unicorn,32.0,38.0
+59.0,Deer in severe winter,25.0,45.0
+60.0,thunder dog,30.0,40.0
+61.0,Blue Flame Wolf,28.0,32.0
+62.0,Thunder Boy,29.0,40.0
+63.0,Mystia,32.0,45.0
+64.0,Thunder Guanlong,35.0,47.0
+64.0,Corolla dragon,10.0,39.0
+65.0,water-sliding snake,14.0,26.0
+65.0,quicksand snake,30.0,40.0
+66.0,Soul Eater,36.0,45.0
+67.0,Rock Crusher Turtle,17.0,40.0
+68.0,cat bat monster,5.0,45.0
+69.0,fraternity lizard,18.0,40.0
+70.0,Rong Yan Niang,9.0,38.0
+71.0,Fenggelong,10.0,40.0
+71.0,Frost Song Dragon,36.0,45.0
+72.0,Wave Blade Samurai,23.0,45.0
+73.0,Thunderbird,29.0,40.0
+74.0,Flamingo,34.0,38.0
+75.0,dark witch cat,20.0,29.0
+76.0,Flame Witch Fox,16.0,38.0
+77.0,spring rabbit,35.0,45.0
+78.0,Verita,18.0,38.0
+79.0,silk moth,36.0,45.0
+80.0,Faerie Dragon,18.0,45.0
+81.0,Huo Linger,9.0,38.0
+81.0,Shui Linger,9.0,19.0
+82.0,Bihailong,17.0,22.0
+83.0,Ice Thorn Beast,36.0,45.0
+84.0,Hell King,33.0,38.0
+84.0,Hellfire King,34.0,38.0
+85.0,Pecorone,15.0,20.0
+85.0,Parker,31.0,31.0
+86.0,Allother,30.0,30.0
+86.0,Lian Lilong,17.0,23.0
+87.0,Hualina,18.0,28.0
+88.0,Frost Beast,42.0,45.0
+88.0,Lava Beast,34.0,38.0
+89.0,King Melupa,23.0,45.0
+89.0,Ice Emperor Melpa,46.0,46.0
+90.0,snow mammoth,41.0,45.0
+90.0,Mammoth,30.0,40.0
+91.0,Green Moss Velvet,38.0,45.0
+91.0,White Velvet Snow Monster,41.0,45.0
+92.0,Kaigres,30.0,45.0
+93.0,Cloud sea deer,15.0,45.0
+94.0,Night Mephit,20.0,31.0
+95.0,Tianyulong,23.0,45.0
+96.0,Flame Glory,40.0,49.0
+97.0,Thunderbird,24.0,28.0
+98.0,Demon Dragon,40.0,48.0
+99.0,Dark Armored Scorpion,40.0,45.0
+100.0,Anubis,47.0,47.0
+101.0,Sea-covering dragon,45.0,45.0
+101.0,Teng Yanlong,40.0,45.0
+102.0,Qingque,42.0,45.0
+102.0,Suzaku,40.0,45.0
+103.0,Lightning Bear,18.0,22.0
+104.0,lily queen,40.0,45.0
+104.0,black moon queen,49.0,49.0
+105.0,Horus,40.0,45.0
+106.0,Pollux,40.0,45.0
+107.0,Heterogeneous Griffin,40.0,45.0
+108.0,Knight of Light,50.0,50.0
+109.0,Chaos Knight,50.0,50.0
+110.0,Winter Caller,50.0,50.0
+111.0,Vortex Dragon,50.0,50.0

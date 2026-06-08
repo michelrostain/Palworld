@@ -1,0 +1,131 @@
+name,value,attribute,is_boss
+Chaos Knight,260.0,hp,True
+Chaos Knight,130.0,hp,False
+Winter Caller Beast,420.0,hp,True
+Winter Caller,140.0,hp,False
+Night Caller,420.0,hp,True
+Night Caller,140.0,hp,False
+Vortex Dragon,330.0,hp,True
+Vortex Dragon,110.0,hp,False
+Holy Light Knight,260.0,hp,True
+Knight of Light,130.0,hp,False
+Melupa,90.0,remote_attack,True
+Melupa,75.0,remote_attack,False
+Volt Meow,80.0,remote_attack,True
+Volt Meow,75.0,remote_attack,False
+Snow Mammoth,90.0,remote_attack,True
+snow mammoth,85.0,remote_attack,False
+Zixialu,1000.0,riding_speed,True
+Zixia Deer,900.0,riding_speed,False
+Suzaku,1200.0,riding_speed,True
+Suzaku,1100.0,riding_speed,False
+Yunhailu,1150.0,riding_speed,True
+Cloud sea deer,1050.0,riding_speed,False
+Hell Flame King,1000.0,riding_speed,True
+Hell King,1000.0,riding_speed,True
+Hellfire King,900.0,riding_speed,False
+Hell King,900.0,riding_speed,False
+Heterogeneous Griffin,1300.0,riding_speed,True
+Heterogeneous Griffin,1200.0,riding_speed,False
+Ye Panda,800.0,riding_speed,True
+Ye Panda,700.0,riding_speed,False
+Flame Glory,1000.0,riding_speed,True
+Flame Glory,900.0,riding_speed,False
+Severe Winter Deer,800.0,riding_speed,True
+Deer in severe winter,700.0,riding_speed,False
+Thunderbird,1300.0,riding_speed,True
+Thunderbird,1200.0,riding_speed,False
+Snow Mammoth,700.0,riding_speed,True
+snow mammoth,600.0,riding_speed,False
+Evil Qilin,1400.0,riding_speed,True
+evil unicorn,1300.0,riding_speed,False
+Laughing Nightmare Cat,900.0,riding_speed,True
+Laughing Nightmare Cat,800.0,riding_speed,False
+Tianyulong,1050.0,riding_speed,True
+Tianyulong,950.0,riding_speed,False
+Teng Yanlong,800.0,riding_speed,True
+Teng Yanlong,700.0,riding_speed,False
+Firebird,1400.0,riding_speed,True
+Flamingo,1300.0,riding_speed,False
+Water Spirit Dragon,900.0,riding_speed,True
+Water Spirit Dragon,800.0,riding_speed,False
+Frost Song Dragon,950.0,riding_speed,True
+Frost Song Dragon,850.0,riding_speed,False
+Soul-Eating Beast,900.0,riding_speed,True
+Soul Eater,800.0,riding_speed,False
+Mammoth,700.0,riding_speed,True
+Mammoth,600.0,riding_speed,False
+Lava Beast,650.0,riding_speed,True
+Lava Beast,550.0,riding_speed,False
+Qingque,1200.0,riding_speed,True
+Qingque,1100.0,riding_speed,False
+Jiyuelu,1000.0,riding_speed,True
+Only a deer,900.0,riding_speed,False
+Thunder Dog,1200.0,riding_speed,True
+thunder dog,1150.0,riding_speed,False
+Pekeron,900.0,riding_speed,True
+Pecorone,800.0,riding_speed,False
+Pike Dragon,900.0,riding_speed,True
+Parker,800.0,riding_speed,False
+Demon Dragon,900.0,riding_speed,True
+Demon Dragon,800.0,riding_speed,False
+Melupa,900.0,riding_speed,True
+Melupa,800.0,riding_speed,False
+Daddy Mao,600.0,riding_speed,True
+Dad Mao,500.0,riding_speed,False
+Green Moss Velvet Monster,650.0,riding_speed,True
+Green Moss Velvet,550.0,riding_speed,False
+Quicksand Snake,750.0,riding_speed,True
+quicksand snake,650.0,riding_speed,False
+Lianlilong,600.0,riding_speed,True
+Lian Lilong,500.0,riding_speed,False
+Leipanda,800.0,riding_speed,True
+Lei Panda,700.0,riding_speed,False
+Thunderbird,1200.0,riding_speed,True
+Thunderbird,1100.0,riding_speed,False
+Thunderhorne,1200.0,riding_speed,True
+thunder wildebeest,1100.0,riding_speed,False
+Thunder Crown Dragon,800.0,riding_speed,True
+Thunder Guanlong,700.0,riding_speed,False
+King Melupa,800.0,riding_speed,True
+King Melupa,700.0,riding_speed,False
+Elf Dragon,900.0,riding_speed,True
+Faerie Dragon,800.0,riding_speed,False
+Whirlpool Weasel,900.0,riding_speed,True
+Whirling Weasel,800.0,riding_speed,False
+Gale Falcon,850.0,riding_speed,True
+Swift Falcon,750.0,riding_speed,False
+Fire Qilin,1400.0,riding_speed,True
+fire unicorn,1300.0,riding_speed,False
+Night Caller,1600.0,riding_speed,True
+Night Caller,1500.0,riding_speed,False
+Winter Caller Beast,1600.0,riding_speed,True
+Winter Caller,1500.0,riding_speed,False
+Water Skiing Snake,750.0,riding_speed,True
+water-sliding snake,650.0,riding_speed,False
+Corolla Dragon,800.0,riding_speed,True
+Corolla dragon,700.0,riding_speed,False
+Horus,1500.0,riding_speed,True
+Horus,1400.0,riding_speed,False
+Frost Beast,650.0,riding_speed,True
+Frost Beast,550.0,riding_speed,False
+Allison,600.0,riding_speed,True
+Allother,500.0,riding_speed,False
+Sea-covering Dragon,800.0,riding_speed,True
+Sea-covering dragon,700.0,riding_speed,False
+Fenggelong,950.0,riding_speed,True
+Fenggelong,850.0,riding_speed,False
+Blazing Ox,900.0,riding_speed,True
+Blazing Ox,800.0,riding_speed,False
+Grassy Pig,800.0,riding_speed,True
+sage pig,700.0,riding_speed,False
+Blue Flame Wolf,1000.0,riding_speed,True
+Blue Flame Wolf,900.0,riding_speed,False
+Ice Emperor Melupa,800.0,riding_speed,True
+Ice Emperor Melpa,700.0,riding_speed,False
+Bihailong,900.0,riding_speed,True
+Bihailong,800.0,riding_speed,False
+Lightning Bear,650.0,riding_speed,True
+Lightning Bear,550.0,riding_speed,False
+White Velvet Snow Monster,650.0,riding_speed,True
+White Velvet Snow Monster,550.0,riding_speed,False

@@ -1,6 +1,4 @@
-Analyse_des_Pals.pdf
-
-/data
+Sujet/Analyse_des_Pals.pdf
 
 .venv
 
@@ -13,3 +11,5 @@ Test_code.py
 import_colonne_manquante.py
 
 importcode.py
+
+testsql.sql

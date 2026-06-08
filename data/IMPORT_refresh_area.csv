@@ -1,0 +1,285 @@
+id,name,min_level,fecundity,refresh_type,night_only,refresh_area,max_level
+1.0,Mian Youyou,1.0,1470.0,Creeps,,grassland,
+2.0,Naughty cat,1.0,1460.0,Creeps,,grassland,
+3.0,Pipi Chicken,1.0,1500.0,Creeps,,grassland,
+4.0,green leaf rat,2.0,1430.0,Creeps,,islands,
+5.0,tinder fox,2.0,1400.0,Creeps,,islands,
+6.0,surf duck,2.0,1330.0,Creeps,,islands,
+7.0,Volt Meow,3.0,1410.0,Creeps,,grassland,
+8.0,Neolepithecus,2.0,1250.0,Creeps,,islands,
+9.0,Fire Deer,2.0,1155.0,Creeps,,islands,
+10.0,Keimaru,2.0,1350.0,Creeps,,grassland,
+11.0,King Keimaru,15.0,520.0,Secret Domain BOSS,,grassland,
+12.0,ice agouti,10.0,1360.0,event,,Random events,
+12.0,electric rat,3.0,1370.0,Creeps,,grassland,
+13.0,Ye NiNi,2.0,1240.0,Creeps,,islands,
+13.0,Ye Ni Ni (Special),2.0,1240.0,Creeps,,islands,
+14.0,Tamamo fox,3.0,1450.0,Creeps,,grassland,
+15.0,Tikar,3.0,1390.0,Creeps,yes,grassland,
+15.0,Tikar,3.0,1390.0,Creeps,yes,islands,
+16.0,pot elephant,1.0,1490.0,Creeps,,grassland,
+17.0,Look at the devil,3.0,1380.0,Creeps,yes,grassland,
+17.0,Look at the devil,3.0,1380.0,Creeps,yes,islands,
+18.0,Miruffy,2.0,1455.0,Creeps,,grassland,
+18.0,Miruffy,2.0,1455.0,Creeps,,islands,
+19.0,sleep demon,3.0,1230.0,Creeps,yes,grassland,
+20.0,sage pig,2.0,1130.0,Creeps,,islands,
+21.0,Lunati,3.0,1180.0,Creeps,yes,islands,
+22.0,Escape Rat,5.0,1220.0,Creeps,,dungeon,
+23.0,squid,5.0,1290.0,Creeps,,dungeon,
+24.0,ice cream,30.0,1440.0,Creeps,,Snow,
+24.0,Meowster,5.0,1480.0,Creeps,,dungeon,
+25.0,Rumiel,2.0,870.0,Creeps,,grassland,
+26.0,hunting wolves,4.0,1060.0,Creeps,,islands,
+27.0,Fried egg bird,11.0,1340.0,Creeps,,grassland,
+28.0,Bona Rabbit,10.0,1280.0,event,,Random events,
+29.0,Boba Cow,10.0,910.0,Creeps,,grassland,
+30.0,Thorn Fairy,16.0,1320.0,Creeps,,forest,
+31.0,red shark,25.0,1100.0,Creeps,,volcano,
+31.0,Sharkboy,20.0,1090.0,Creeps,,forest,
+32.0,Icebound Spirit,33.0,1422.0,Creeps,yes,Snow,
+32.0,Hanging spirit,14.0,1420.0,Random dungeon boss,,dungeon,
+32.0,Hanging spirit,14.0,1420.0,Creeps,,grassland,
+33.0,Ye Panda,25.0,430.0,Creeps,,forest,
+33.0,Lei Panda,31.0,390.0,Wild BOSS,,grassland,
+34.0,Marshmallow,14.0,1190.0,Creeps,,grassland,
+34.0,Marshmallow,14.0,1190.0,Random dungeon boss,,dungeon,
+35.0,bush sheep,6.0,930.0,Random dungeon boss,,dungeon,
+36.0,Melupa,5.0,890.0,Wild BOSS,,grassland,
+37.0,Only a deer,18.0,900.0,Creeps,,game reserve,
+37.0,Zixia Deer,6.0,920.0,Random dungeon boss,,dungeon,
+38.0,Swift Falcon,9.0,420.0,Creeps,,grassland,
+39.0,Ji Xiaotu,2.0,1310.0,Creeps,,islands,
+40.0,Dark Demon Sheep,40.0,580.0,Creeps,,game reserve,
+40.0,Balrog Sheep,29.0,590.0,Creeps,,volcano,
+41.0,Huan Yue Butterfly,18.0,490.0,Creeps,,forest,
+42.0,Blazing Ox,9.0,790.0,Creeps,,grassland,
+43.0,Pa Pa Pa Catfish,14.0,895.0,Random dungeon boss,,dungeon,
+43.0,Pa Pa Pa Catfish,14.0,895.0,Wild BOSS,,grassland,
+44.0,Black Crow Hermit,12.0,1080.0,Creeps,yes,grassland,
+45.0,punk lizard,29.0,1120.0,Creeps,,volcano,
+45.0,Hot-blooded lizard,15.0,1140.0,Creeps,yes,volcano,
+46.0,Moonscythe Demon,12.0,950.0,Creeps,yes,grassland,
+47.0,Tianqinniao,9.0,1030.0,Creeps,,grassland,
+48.0,mountain shooter,30.0,1000.0,Creeps,,desert,
+48.0,Feather Archer,21.0,1020.0,event,,Random events,
+49.0,Iron Fist Ape,18.0,1040.0,event,,Random events,
+50.0,knight bee,20.0,1070.0,Creeps,,dungeon,
+50.0,knight bee,20.0,1070.0,Creeps,,forest,
+51.0,queen bee,28.0,330.0,Creeps,,forest,
+52.0,Laughing Nightmare Cat,17.0,510.0,Wild BOSS,,grassland,
+53.0,Mao duster,7.0,1300.0,Wild BOSS,,grassland,
+54.0,Dad Mao,11.0,410.0,Wild BOSS,,grassland,
+55.0,Whirling Weasel,11.0,800.0,Wild BOSS,,grassland,
+56.0,thunder wildebeest,7.0,680.0,Creeps,,grassland,
+57.0,blowing snow fox,28.0,760.0,Creeps,,forest snow,
+58.0,fire unicorn,29.0,360.0,Creeps,,volcano,
+58.0,fire unicorn,29.0,360.0,Wild BOSS,,grassland,
+58.0,evil unicorn,32.0,240.0,Creeps,,dungeon,
+59.0,Deer in severe winter,25.0,880.0,Creeps,,forest snow,
+60.0,thunder dog,30.0,740.0,Creeps,,desert,
+61.0,Blue Flame Wolf,28.0,830.0,Creeps,yes,forest snow,
+62.0,Thunder Boy,29.0,1210.0,Creeps,,desert,
+63.0,Mystia,32.0,1110.0,Secret Domain BOSS,,grassland,
+64.0,Corolla dragon,10.0,820.0,Random dungeon boss,,dungeon,
+64.0,Thunder Guanlong,35.0,810.0,Creeps,,desert,
+65.0,quicksand snake,30.0,550.0,Creeps,,desert,
+65.0,water-sliding snake,14.0,560.0,Random dungeon boss,,dungeon,
+66.0,Soul Eater,36.0,1150.0,Creeps,yes,Snow,
+67.0,Rock Crusher Turtle,17.0,850.0,Random dungeon boss,,dungeon,
+68.0,cat bat monster,5.0,750.0,Creeps,yes,islands,
+69.0,fraternity lizard,18.0,940.0,Creeps,yes,grassland,
+70.0,Rong Yan Niang,9.0,1405.0,Creeps,,volcano,
+71.0,Fenggelong,10.0,660.0,Creeps,,grassland,
+71.0,Frost Song Dragon,36.0,620.0,Creeps,yes,Snow,
+72.0,Wave Blade Samurai,23.0,640.0,Secret Domain BOSS,,grassland,
+73.0,Thunderbird,29.0,220.0,Wild BOSS,,grassland,
+74.0,Flamingo,34.0,380.0,Creeps,,volcano,
+75.0,dark witch cat,20.0,700.0,Creeps,,dungeon,
+76.0,Flame Witch Fox,16.0,1160.0,Creeps,,volcano,
+77.0,spring rabbit,35.0,990.0,Secret Domain BOSS,,forest,
+78.0,Verita,18.0,1050.0,Creeps,,game reserve,
+79.0,silk moth,36.0,450.0,Creeps,,Snow,
+80.0,Faerie Dragon,18.0,540.0,Creeps,,game reserve,
+81.0,Shui Linger,9.0,1260.0,Creeps,,grassland,
+81.0,Huo Linger,9.0,1270.0,Creeps,,volcano,
+82.0,Bihailong,17.0,500.0,Wild BOSS,,grassland,
+83.0,Ice Thorn Beast,36.0,130.0,Creeps,,Snow,
+84.0,Hellfire King,34.0,710.0,Creeps,,volcano,
+84.0,Hell King,33.0,670.0,Creeps,yes,volcano,
+85.0,Pecorone,15.0,280.0,Creeps,,grassland,
+85.0,Parker,31.0,270.0,Secret Domain BOSS,,grassland,
+86.0,Allother,30.0,840.0,Wild BOSS,,grassland,
+86.0,Lian Lilong,17.0,860.0,Creeps,,grassland,
+87.0,Hualina,18.0,780.0,Creeps,,game reserve,
+88.0,Frost Beast,42.0,230.0,Creeps,,dungeon,
+88.0,Frost Beast,42.0,230.0,Random dungeon boss,,dungeon,
+88.0,Lava Beast,34.0,320.0,Creeps,,volcano,
+89.0,Ice Emperor Melpa,46.0,440.0,Wild BOSS,,Snow,
+89.0,King Melupa,23.0,470.0,Wild BOSS,,grassland,
+90.0,Mammoth,30.0,300.0,Creeps,,islands,
+90.0,snow mammoth,41.0,290.0,Creeps,,Snow,
+91.0,White Velvet Snow Monster,41.0,460.0,Creeps,,Snow,
+91.0,Green Moss Velvet,38.0,480.0,Wild BOSS,,grassland,
+92.0,Kaigres,30.0,340.0,Secret Domain BOSS,,forest,
+93.0,Cloud sea deer,15.0,980.0,Wild BOSS,,grassland,
+94.0,Night Mephit,20.0,1010.0,Creeps,,dungeon,
+95.0,Tianyulong,23.0,350.0,Secret Domain BOSS,,grassland,
+96.0,Flame Glory,40.0,10.0,Creeps,,game reserve,
+97.0,Thunderbird,24.0,190.0,Creeps,yes,forest,
+98.0,Demon Dragon,40.0,150.0,Creeps,,game reserve,
+99.0,Dark Armored Scorpion,40.0,260.0,Creeps,,game reserve,
+100.0,Anubis,47.0,570.0,Wild BOSS,,grassland,
+101.0,Teng Yanlong,40.0,315.0,Creeps,,game reserve,
+101.0,Sea-covering dragon,45.0,310.0,Wild BOSS,,grassland,
+102.0,Suzaku,40.0,50.0,Creeps,,desert,
+102.0,Qingque,42.0,30.0,Random dungeon boss,,dungeon,
+103.0,Lightning Bear,18.0,200.0,Creeps,,game reserve,
+104.0,lily queen,40.0,250.0,Creeps,,game reserve,
+104.0,black moon queen,49.0,210.0,Wild BOSS,,Snow,
+105.0,Horus,40.0,370.0,Creeps,,game reserve,
+106.0,Pollux,40.0,140.0,Creeps,,game reserve,
+107.0,Heterogeneous Griffin,40.0,60.0,Creeps,,game reserve,
+108.0,Knight of Light,50.0,80.0,Wild BOSS,,desert,
+109.0,Chaos Knight,50.0,70.0,Wild BOSS,,desert,
+110.0,Winter Caller,50.0,120.0,Wild BOSS,,Snow,
+111.0,Vortex Dragon,50.0,90.0,Wild BOSS,,volcano,
+1.0,Mian Youyou,,,Creeps,,grassland,14.0
+2.0,Naughty cat,,,Random dungeon boss,,dungeon,13.0
+3.0,Pipi Chicken,,,Random dungeon boss,,dungeon,13.0
+4.0,green leaf rat,,,Random dungeon boss,,dungeon,13.0
+5.0,tinder fox,,,Wild BOSS,,grassland,18.0
+6.0,surf duck,,,Random dungeon boss,,dungeon,13.0
+6.0,surf duck,,,Creeps,,grassland,13.0
+7.0,Volt Meow,,,Creeps,,grassland,17.0
+8.0,Neolepithecus,,,Random dungeon boss,,dungeon,13.0
+9.0,Fire Deer,,,Random dungeon boss,,dungeon,13.0
+10.0,Keimaru,,,Random dungeon boss,,dungeon,45.0
+11.0,King Keimaru,,,Creeps,,game reserve,22.0
+12.0,ice agouti,,,event,,Random events,10.0
+12.0,electric rat,,,Random dungeon boss,,dungeon,13.0
+13.0,Ye NiNi,,,Creeps,,grassland,14.0
+13.0,Ye Ni Ni (Special),,,Creeps,,grassland,14.0
+14.0,Tamamo fox,,,Random dungeon boss,,dungeon,13.0
+15.0,Tikar,,,Creeps,yes,grassland,14.0
+16.0,pot elephant,,,Random dungeon boss,,dungeon,13.0
+17.0,Look at the devil,,,Creeps,yes,grassland,14.0
+18.0,Miruffy,,,Creeps,,grassland,14.0
+19.0,sleep demon,,,Creeps,,dungeon,15.0
+20.0,sage pig,,,Random dungeon boss,,dungeon,13.0
+21.0,Lunati,,,Random dungeon boss,,dungeon,19.0
+22.0,Escape Rat,,,Random dungeon boss,,dungeon,40.0
+23.0,squid,,,Random dungeon boss,,dungeon,13.0
+24.0,ice cream,,,Random dungeon boss,,dungeon,45.0
+24.0,Meowster,,,Creeps,,dungeon,15.0
+25.0,Rumiel,,,Random dungeon boss,,dungeon,13.0
+26.0,hunting wolves,,,Creeps,,grassland,15.0
+27.0,Fried egg bird,,,Random dungeon boss,,dungeon,40.0
+28.0,Bona Rabbit,,,Random dungeon boss,,dungeon,29.0
+29.0,Boba Cow,,,Random dungeon boss,,dungeon,19.0
+30.0,Thorn Fairy,,,Random dungeon boss,,dungeon,29.0
+31.0,red shark,,,Random dungeon boss,,dungeon,38.0
+31.0,Sharkboy,,,Random dungeon boss,,dungeon,29.0
+32.0,Icebound Spirit,,,Creeps,yes,Snow,35.0
+32.0,Hanging spirit,,,Random dungeon boss,,dungeon,40.0
+33.0,Ye Panda,,,Random dungeon boss,,dungeon,29.0
+33.0,Lei Panda,,,Creeps,,dungeon,37.0
+34.0,Marshmallow,,,Random dungeon boss,,dungeon,19.0
+35.0,bush sheep,,,Creeps,,Snow,41.0
+36.0,Melupa,,,Creeps,,grassland,17.0
+37.0,Only a deer,,,Creeps,,game reserve,22.0
+37.0,Zixia Deer,,,Random dungeon boss,,dungeon,13.0
+38.0,Swift Falcon,,,Random dungeon boss,,dungeon,40.0
+39.0,Ji Xiaotu,,,Random dungeon boss,,dungeon,19.0
+40.0,Dark Demon Sheep,,,Creeps,,game reserve,45.0
+40.0,Balrog Sheep,,,Random dungeon boss,,dungeon,38.0
+41.0,Huan Yue Butterfly,,,Random dungeon boss,,dungeon,29.0
+42.0,Blazing Ox,,,Creeps,,Snow,39.0
+43.0,Pa Pa Pa Catfish,,,Random dungeon boss,,dungeon,38.0
+44.0,Black Crow Hermit,,,Random dungeon boss,,dungeon,40.0
+45.0,punk lizard,,,Random dungeon boss,,dungeon,40.0
+45.0,Hot-blooded lizard,,,Random dungeon boss,,dungeon,38.0
+46.0,Moonscythe Demon,,,Random dungeon boss,,dungeon,29.0
+47.0,Tianqinniao,,,Random dungeon boss,,dungeon,29.0
+48.0,mountain shooter,,,Random dungeon boss,,dungeon,40.0
+48.0,Feather Archer,,,Random dungeon boss,,dungeon,29.0
+49.0,Iron Fist Ape,,,Random dungeon boss,,dungeon,29.0
+50.0,knight bee,,,Wild BOSS,,forest,25.0
+51.0,queen bee,,,Wild BOSS,,forest,31.0
+52.0,Laughing Nightmare Cat,,,Random dungeon boss,,dungeon,29.0
+53.0,Mao duster,,,Creeps,,forest snow,27.0
+54.0,Dad Mao,,,Creeps,,forest snow,32.0
+55.0,Whirling Weasel,,,Random dungeon boss,,dungeon,45.0
+56.0,thunder wildebeest,,,Wild BOSS,,grassland,31.0
+57.0,blowing snow fox,,,Creeps,,forest snow,32.0
+58.0,fire unicorn,,,Random dungeon boss,,dungeon,38.0
+58.0,evil unicorn,,,Random dungeon boss,,dungeon,38.0
+59.0,Deer in severe winter,,,Random dungeon boss,,dungeon,45.0
+60.0,thunder dog,,,Random dungeon boss,,dungeon,40.0
+61.0,Blue Flame Wolf,,,Creeps,yes,forest snow,32.0
+62.0,Thunder Boy,,,Random dungeon boss,,dungeon,40.0
+63.0,Mystia,,,Random dungeon boss,,dungeon,45.0
+64.0,Corolla dragon,,,event,,Random events,39.0
+64.0,Thunder Guanlong,,,Wild BOSS,,desert,47.0
+65.0,quicksand snake,,,Random dungeon boss,,dungeon,40.0
+65.0,water-sliding snake,,,Creeps,yes,forest,26.0
+66.0,Soul Eater,,,Random dungeon boss,,dungeon,45.0
+67.0,Rock Crusher Turtle,,,Random dungeon boss,,dungeon,40.0
+68.0,cat bat monster,,,Random dungeon boss,,dungeon,45.0
+69.0,fraternity lizard,,,Random dungeon boss,,dungeon,40.0
+70.0,Rong Yan Niang,,,Random dungeon boss,,dungeon,38.0
+71.0,Fenggelong,,,event,,Random events,40.0
+71.0,Frost Song Dragon,,,Random dungeon boss,,dungeon,45.0
+72.0,Wave Blade Samurai,,,Creeps,,game reserve,45.0
+73.0,Thunderbird,,,Random dungeon boss,,dungeon,40.0
+74.0,Flamingo,,,Random dungeon boss,,dungeon,38.0
+75.0,dark witch cat,,,Random dungeon boss,,dungeon,29.0
+76.0,Flame Witch Fox,,,Random dungeon boss,,dungeon,38.0
+77.0,spring rabbit,,,Creeps,,game reserve,45.0
+78.0,Verita,,,Secret Domain BOSS,,forest,38.0
+79.0,silk moth,,,Random dungeon boss,,dungeon,45.0
+80.0,Faerie Dragon,,,Random dungeon boss,,dungeon,45.0
+81.0,Shui Linger,,,Random dungeon boss,,dungeon,19.0
+81.0,Huo Linger,,,Random dungeon boss,,dungeon,38.0
+82.0,Bihailong,,,Creeps,,game reserve,22.0
+83.0,Ice Thorn Beast,,,Random dungeon boss,,dungeon,45.0
+84.0,Hellfire King,,,Random dungeon boss,,dungeon,38.0
+84.0,Hell King,,,Random dungeon boss,,dungeon,38.0
+85.0,Pecorone,,,event,,Random events,20.0
+85.0,Pecorone,,,Creeps,,grassland,20.0
+85.0,Parker,,,Secret Domain BOSS,,grassland,31.0
+86.0,Allother,,,Wild BOSS,,grassland,30.0
+86.0,Lian Lilong,,,Wild BOSS,,grassland,23.0
+87.0,Hualina,,,Secret Domain BOSS,,forest,28.0
+88.0,Frost Beast,,,Random dungeon boss,,dungeon,45.0
+88.0,Lava Beast,,,Random dungeon boss,,dungeon,38.0
+89.0,Ice Emperor Melpa,,,Wild BOSS,,Snow,46.0
+89.0,King Melupa,,,Creeps,,game reserve,45.0
+90.0,Mammoth,,,Creeps,,Snow,40.0
+90.0,snow mammoth,,,Random dungeon boss,,dungeon,45.0
+91.0,White Velvet Snow Monster,,,Random dungeon boss,,dungeon,45.0
+91.0,Green Moss Velvet,,,Creeps,,game reserve,45.0
+92.0,Kaigres,,,Creeps,,game reserve,45.0
+93.0,Cloud sea deer,,,Creeps,,game reserve,45.0
+94.0,Night Mephit,,,Wild BOSS,,grassland,31.0
+95.0,Tianyulong,,,Random dungeon boss,,dungeon,45.0
+95.0,Tianyulong,,,Creeps,,game reserve,45.0
+96.0,Flame Glory,,,Wild BOSS,,volcano,49.0
+97.0,Thunderbird,,,Creeps,yes,forest,28.0
+98.0,Demon Dragon,,,Wild BOSS,,volcano,48.0
+99.0,Dark Armored Scorpion,,,Creeps,,game reserve,45.0
+100.0,Anubis,,,Wild BOSS,,grassland,47.0
+101.0,Teng Yanlong,,,Creeps,,game reserve,45.0
+101.0,Sea-covering dragon,,,Wild BOSS,,grassland,45.0
+102.0,Suzaku,,,Wild BOSS,,desert,45.0
+102.0,Qingque,,,Random dungeon boss,,dungeon,45.0
+103.0,Lightning Bear,,,Creeps,,game reserve,22.0
+104.0,lily queen,,,Creeps,,game reserve,45.0
+104.0,black moon queen,,,Wild BOSS,,Snow,49.0
+105.0,Horus,,,Creeps,,game reserve,45.0
+106.0,Pollux,,,Creeps,,game reserve,45.0
+107.0,Heterogeneous Griffin,,,Creeps,,game reserve,45.0
+108.0,Knight of Light,,,Wild BOSS,,desert,50.0
+109.0,Chaos Knight,,,Wild BOSS,,desert,50.0
+110.0,Winter Caller,,,Wild BOSS,,Snow,50.0
+111.0,Vortex Dragon,,,Wild BOSS,,volcano,50.0

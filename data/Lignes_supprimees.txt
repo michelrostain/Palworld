@@ -1,0 +1,17 @@
+combat attribute table : 
+Table of Contents Palu Job Skill Table Skill Learning Level Tower BOSS Attributes Comparison with Normal BOSS Attributes Comparison of Partner Skill Values Individual Value Calculator,,,,,,,,,,,,,,,,,,,,,,,,,,,Non-bonus panel attack power range reference,,,,,,,,,,,,,,,,Partner skills,,,,,,
+
+Refresh level : 
+"PS: This table only refreshes the data and does not include all occurrences of Palu. For example, the level 10 Balrog Sheep and Mammoth fights that appear in Maple Leaf Forest are random events. pending upgrade",,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+Pallu refresh level reference,,,,,Minimum appearance level of Palu + refresh area,,,,,,,,Palu's maximum appearance level + refresh area,,,,,
+,,,,,,,,,,,,,,,,,,
+
+comparison of ordinary BOSS
+"The BOSS version of each Palu only takes 20%~40% damage, has a capture rate of about 70%, has a riding sprint speed of 100 points, and is larger in size.",,,,,,,
+"In addition, a small number of BOSS have differences in HP and attack, see the table below. There is no difference in other attributes except those listed below",,,,,,,
+,,,,,,,
+
+Job skills table :
+Related Links Directory Palu Combat Attribute Table Food BUFF Work Disease DEBUFF,,,,,,,,,,,,,,,,,,,,,,
+
