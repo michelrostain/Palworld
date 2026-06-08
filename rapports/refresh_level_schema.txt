@@ -1,0 +1,8 @@
+Table : refresh_level
+========================================
+Colonne                        Type                 Null   Clé   
+----------------------------------------
+id                             float                YES          
+name                           varchar(255)         YES          
+min_level                      float                YES          
+max_level                      float                YES          

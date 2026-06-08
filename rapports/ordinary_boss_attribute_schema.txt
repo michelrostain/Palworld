@@ -1,0 +1,8 @@
+Table : ordinary_boss_attribute
+========================================
+Colonne                        Type                 Null   Clé   
+----------------------------------------
+name                           varchar(255)         YES          
+value                          float                YES          
+attribute                      varchar(255)         YES          
+is_boss                        tinyint(1)           YES          

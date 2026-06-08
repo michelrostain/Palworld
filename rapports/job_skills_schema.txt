@@ -1,0 +1,23 @@
+Table : job_skills
+========================================
+Colonne                        Type                 Null   Clé   
+----------------------------------------
+id                             int                  YES          
+english_name                   varchar(255)         YES          
+volume_size                    varchar(255)         YES          
+food_intake                    int                  YES          
+night_shift                    varchar(255)         YES          
+total_skills                   int                  YES          
+make_a_fire                    int                  YES          
+watering                       int                  YES          
+planting                       int                  YES          
+generate_electricity           int                  YES          
+manual                         int                  YES          
+collection                     int                  YES          
+logging                        int                  YES          
+mining                         int                  YES          
+pharmaceutical                 int                  YES          
+cool_down                      int                  YES          
+pasture                        int                  YES          
+carry                          int                  YES          
+handling_speed                 float                YES          

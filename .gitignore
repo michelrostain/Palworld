@@ -5,3 +5,11 @@ Analyse_des_Pals.pdf
 .venv
 
 Analyse_des_pals_presentation.txt
+
+.env
+
+Test_code.py
+
+import_colonne_manquante.py
+
+importcode.py

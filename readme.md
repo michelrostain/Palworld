@@ -78,3 +78,45 @@ combat_attribute : ID, chinese_name, name
 hidden_attribute : code_name (avec GYM et BOSS extrait dans une autre colonne)
 job_skills : ID, english_name, chinese_name
 
+
+### Les graphiques    
+Le process : via DBEaver, visualisation des tables de la BDD. Les requêtes sql sont très pratiques à  expérimenter.  
+
+feature engineering : ctéation d'intervalles pour rendre les graphiques plus lisibles :    
+- Intervalles de points de vie
+- Intervalles de niveau de rareté
+
+
+Corrélation entre les 4 attributs de combat : il y a des corrélations faibles entre ces quatre attribut de combat basiques: hp, melee_attack, remote_attack, defense.    
+En revanche il y a une corrélation forte entre : 
+- Rarity et :    
+    - HP
+    - Remote_attack
+    - Defense    
+- d_total_4 et rarity
+
+Ce qui confirme donc que les pals rares sont globalement plus performants en combats.   
+IA : On constate quelques outliers, qui doivent être explicables pour d'autres raisons    
+Moi : il sera donc pertinent de comparer rarity avec d'autres colonnes d'autres tables.    
+En effet le jeu c'est la capture, donc la rareté est centrale dans le fonctionnement du jeu.
+IA : propose 3 axes :     
+- rarity vs capture_probability    
+- rarity vs total_skills    
+- rarity vs foodamount
+
+Moi : 
+- rarity vs hidden_attribute.size
+- rarity vs job_skills.ranch_items   
+- rarity vs hidden_attribute.somme(breathing_fire, watering, planting, generate_electricity, oilextraction, pharmaceutical, cool_down, carry, pasture)    
+    - Répartition en trois groupe :     
+        - production : breathing_fire, watering, planting, generate_electricity, oilextraction, logging, mining, collection, manual
+        - Soin : pharmaceutical, cool_down, carry, pasture
+
+Axe d'amélioration
+Groupes constitués suivant les risques à prendre en fonction du choix de la vitesse d'avancement, de l'objectif du joueur : 
+Etape 1 : génère un groupe de 15 pals les plus adéquat pour comencder,     
+Etape 2 : génère un group de n pals à capturer pour arriver en complément idéal du premier groupe (farming, capacité de combats, de reproduction, de travail)
+Etape 3 : etc.
+
+Cependant, comme il n'y a pas de tour par tour, il faudra que le joueur se forme au combat.
+ 

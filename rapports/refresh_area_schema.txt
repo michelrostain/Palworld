@@ -1,0 +1,12 @@
+Table : refresh_area
+========================================
+Colonne                        Type                 Null   Clé   
+----------------------------------------
+id                             float                YES          
+name                           varchar(255)         YES          
+min_level                      float                YES          
+fecundity                      float                YES          
+refresh_type                   varchar(255)         YES          
+night_only                     varchar(255)         YES          
+refresh_area                   varchar(255)         YES          
+max_level                      float                YES          

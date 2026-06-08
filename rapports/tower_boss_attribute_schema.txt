@@ -1,0 +1,21 @@
+Table : tower_boss_attribute
+========================================
+Colonne                        Type                 Null   Clé   
+----------------------------------------
+name                           varchar(255)         YES          
+hp                             int                  YES          
+melee_attack                   int                  YES          
+remote_attack                  int                  YES          
+defense                        int                  YES          
+support                        int                  YES          
+experience_ratio               int                  YES          
+slow_walking_speed             int                  YES          
+walking_speed                  int                  YES          
+running_speed                  int                  YES          
+riding_speed                   int                  YES          
+handling_speed                 int                  YES          
+ignore_the_bluntness           tinyint(1)           YES          
+ignore_displacement            tinyint(1)           YES          
+biologicalgrade                int                  YES          
+endurance                      int                  YES          
+fecundity                      int                  YES          

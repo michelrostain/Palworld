@@ -1,0 +1,44 @@
+Table : combat_attribute
+========================================
+Colonne                        Type                 Null   Clé   
+----------------------------------------
+id                             int                  YES          
+chinese_name                   varchar(255)         YES          
+name                           varchar(255)         YES          
+codename                       varchar(255)         YES          
+tribe                          varchar(255)         YES          
+bpclass                        varchar(255)         YES          
+variant                        varchar(255)         YES          
+volume_size                    varchar(255)         YES          
+rarity                         int                  YES          
+element_1                      varchar(255)         YES          
+element_2                      varchar(255)         YES          
+genuscategory                  varchar(255)         YES          
+nocturnal                      varchar(255)         YES          
+d_total_4                      int                  YES          
+hp                             int                  YES          
+melee_attack                   int                  YES          
+remote_attack                  int                  YES          
+defense                        int                  YES          
+support                        int                  YES          
+level_1                        varchar(255)         YES          
+level_20                       varchar(255)         YES          
+level_50                       varchar(255)         YES          
+airresponse                    varchar(255)         YES          
+endurance                      int                  YES          
+slow_walking_speed             int                  YES          
+walking_speed                  int                  YES          
+running_speed                  int                  YES          
+riding_sprint_speed            float                YES          
+damage_multiplier              varchar(255)         YES          
+catch_rate                     varchar(255)         YES          
+price                          int                  YES          
+must_bring_entry_1             varchar(255)         YES          
+must_bring_entry_2             varchar(255)         YES          
+numerical_description          varchar(255)         YES          
+lv1                            varchar(255)         YES          
+lv2                            varchar(255)         YES          
+lv3                            varchar(255)         YES          
+lv4                            varchar(255)         YES          
+lv5                            varchar(255)         YES          
+skill_description              varchar(255)         YES          
